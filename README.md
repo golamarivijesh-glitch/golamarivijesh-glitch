@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://vijesh-portfolio-seven.vercel.app"><img src="https://img.shields.io/badge/Portfolio-vijesh--portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://vijesh-portfolio-seven.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-4285F4?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Résumé"/></a>
+  <a href="https://github.com/golamarivijesh-glitch/golamarivijesh-glitch/raw/main/Vijesh-Reddy-Golamari-Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-4285F4?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Résumé"/></a>
   <img src="https://img.shields.io/badge/Open%20to-Opportunities-34D399?style=for-the-badge" alt="Open to opportunities"/>
 </p>
 
